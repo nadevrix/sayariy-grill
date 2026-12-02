@@ -1338,6 +1338,21 @@ fieldset legend {
   color: var(--text-secondary);
 }
 
+.map-embed-wrap {
+  border: 1.5px solid var(--gold-editorial);
+  border-radius: var(--radius-sm);
+  background-color: #140f0c;
+}
+
+.map-embed-frame {
+  display: block;
+  inline-size: 100%;
+  min-block-size: 19rem;
+  aspect-ratio: 16 / 10;
+  border: 0;
+  border-radius: calc(var(--radius-sm) - 2px);
+}
+
 /* 10. Pie de página (Footer)
    -------------------------------------------------------------------------- */
 .site-footer {
