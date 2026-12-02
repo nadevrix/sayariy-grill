@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagrama del Sitio Web | Sayariy Grill</title>
+  <meta name="description" content="Diagrama de arquitectura y relación entre las páginas HTML del sitio web de Sayariy Grill.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-main">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <path fill="#dc2626" d="M33 6c3 9-4 14-2 22 2 5 6 7 6 12 0 5-4 9-9 9s-9-4-9-10c0-8 7-13 8-22 3 3 4 6 4 9 3-4 4-11 2-20z"/>
+            <path fill="#f2b705" d="M30 22c2 5-2 8-1 13 1 3 4 4 4 7 0 3-2 5-5 5s-5-2-5-6c0-5 4-8 5-13 1 2 2 3 2 5 1-2 1-6 0-11z"/>
+            <path fill="none" stroke="#f7f1e8" stroke-width="3.5" stroke-linecap="round" d="M12 42c4 8 11 12 20 12s16-4 20-12"/>
+            <path fill="none" stroke="#d8a648" stroke-width="2.5" stroke-linecap="round" d="M10 42h44"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">SAYARIY GRILL</span>
+            <span class="brand-tagline">El origen del verdadero sabor</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Principal">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+            <li><a href="ubicacion.html">Ubicación</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-outline header-cta" href="index.html">Volver al Sitio</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Arquitectura Web (HTML + CSS)</span>
+        <h1>Diagrama del Sitio Web — Sayariy Grill</h1>
+        <p>Representación jerárquica de los 5 documentos HTML principales y cómo se relacionan entre sí mediante enlaces globales y enlaces contextuales.</p>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="titulo-mapa-jerarquico">
+      <div class="container">
+        <div class="diagram-canvas">
+          <div class="section-header">
+            <h2 id="titulo-mapa-jerarquico">1. Mapa Jerárquico de Documentos HTML</h2>
+            <p>La navegación superior y el pie de página conectan las 5 páginas entre sí; además, cada página incluye enlaces directos a las acciones relacionadas.</p>
+          </div>
+
+          <!-- Nivel 1: Página raíz -->
+          <div class="tree-root">
+            <a class="tree-node tree-node--root" href="index.html">
+              <span class="node-file">index.html</span>
+              <h3>Inicio (Página Principal)</h3>
+              <p>Presentación de marca, platos estrella del día, líneas de sabor y accesos rápidos a todo el sitio.</p>
+            </a>
+          </div>
+
+          <div class="tree-trunk" aria-hidden="true"></div>
+          <div class="tree-branch-bar" aria-hidden="true"></div>
+
+          <!-- Nivel 2: 4 documentos HTML conectados -->
+          <div class="tree-level-2">
+            <div class="tree-col">
+              <div class="tree-drop" aria-hidden="true"></div>
+              <a class="tree-node" href="menu.html">
+                <span class="node-file">menu.html</span>
+                <h3>Menú Completo</h3>
+                <p>Carta oficial con precios en Bs y fotografías.</p>
+              </a>
+              <div class="anchor-sublist">
+                <strong>Secciones internas (anclas):</strong>
+                <ul>
+                  <li><code>#cilindro</code> Pollo al Cilindro</li>
+                  <li><code>#costillitas</code> Costillitas de Cerdo</li>
+                  <li><code>#parrilla</code> Hamburguesa, Chicharrón, Chuleta y Tallarín</li>
+                  <li><code>#guarniciones</code> Nuestras Guarniciones</li>
+                  <li><code>#bebidas</code> Bebidas y Sodas</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tree-col">
+              <div class="tree-drop" aria-hidden="true"></div>
+              <a class="tree-node" href="nosotros.html">
+                <span class="node-file">nosotros.html</span>
+                <h3>Nosotros</h3>
+                <p>Historia del emprendimiento y los 3 pilares de cocina al cilindro y parrilla.</p>
+              </a>
+            </div>
+
+            <div class="tree-col">
+              <div class="tree-drop" aria-hidden="true"></div>
+              <a class="tree-node" href="pedidos.html">
+                <span class="node-file">pedidos.html</span>
+                <h3>Pedidos y Reservas</h3>
+                <p>Botones directos a WhatsApp (63 98 06 01 / 71 06 68 32) y formulario HTML5 de orden.</p>
+              </a>
+            </div>
+
+            <div class="tree-col">
+              <div class="tree-drop" aria-hidden="true"></div>
+              <a class="tree-node" href="ubicacion.html">
+                <span class="node-file">ubicacion.html</span>
+                <h3>Ubicación y Horarios</h3>
+                <p>Dirección en Av. Santos Dumont, tabla de horarios y croquis de llegada.</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Relaciones cruzadas -->
+          <div class="relations-grid">
+            <article class="info-card">
+              <h3>Conexión Global (Menú Superior + Footer)</h3>
+              <p>Las <strong>5 páginas</strong> comparten la misma barra de navegación (<code>&lt;nav&gt;</code>) y pie de página (<code>&lt;footer&gt;</code>), permitiendo ir de cualquier documento a cualquier otro en un clic.</p>
+            </article>
+
+            <article class="info-card">
+              <h3>Flujo Comercial Principal</h3>
+              <p><strong>index.html</strong> → dirige al cliente hacia secciones específicas de <strong>menu.html</strong> (<code>#cilindro</code>, <code>#costillitas</code>, <code>#parrilla</code>, <code>#guarniciones</code>, <code>#bebidas</code>) → y desde ahí a <strong>pedidos.html</strong> o <strong>ubicacion.html</strong>.</p>
+            </article>
+          </div>
+
+          <!-- Tabla resumen de relaciones -->
+          <div class="matrix-wrapper">
+            <table class="diagram-table">
+              <caption>2. Matriz de Relación entre Documentos HTML</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Documento HTML</th>
+                  <th scope="col">Rol en el sitio</th>
+                  <th scope="col">Enlaces contextuales hacia...</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><code>index.html</code></th>
+                  <td>Portada y resumen visual</td>
+                  <td><code>menu.html</code> (general y por anclas), <code>nosotros.html</code>, <code>pedidos.html</code>, <code>ubicacion.html</code></td>
+                </tr>
+                <tr>
+                  <th scope="row"><code>menu.html</code></th>
+                  <td>Catálogo de platos, guarniciones y bebidas</td>
+                  <td>Anclas internas (<code>#cilindro</code> ... <code>#bebidas</code>), <code>pedidos.html</code>, <code>ubicacion.html</code></td>
+                </tr>
+                <tr>
+                  <th scope="row"><code>nosotros.html</code></th>
+                  <td>Identidad y método de cocción</td>
+                  <td><code>menu.html</code>, <code>pedidos.html</code>, <code>ubicacion.html</code></td>
+                </tr>
+                <tr>
+                  <th scope="row"><code>pedidos.html</code></th>
+                  <td>Toma de pedidos por WhatsApp y formulario</td>
+                  <td><code>menu.html</code> (consulta de precios), <code>ubicacion.html</code> (punto de recojo)</td>
+                </tr>
+                <tr>
+                  <th scope="row"><code>ubicacion.html</code></th>
+                  <td>Dirección, horarios y croquis</td>
+                  <td><code>pedidos.html</code>, <code>menu.html</code>, enlace externo a Google Maps</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>Sayariy Grill — Documentación académica del sitio web (HTML5 + CSS3).</span>
+        <a href="index.html">Ir a la página principal (index.html)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
